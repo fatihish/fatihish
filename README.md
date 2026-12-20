@@ -6,7 +6,7 @@
 
 # 𝔉  A R C H I V E S
 
-### FAWDYN
+### FATIH
 
 *An ongoing collection of ideas, experiments & creations.*
 
@@ -33,10 +33,10 @@ Curious about the intersection of technology, creativity, and human expression.
 Currently learning, experimenting, building things, and exploring ideas that interest me.
 
 ```yaml
-name: fawdyn
+name: fatih
 based_in: Bangladesh
-studying:
-  - Computer Science
+exploring:
+  - Python
   - Artificial Intelligence
   - Software Development
 
@@ -47,7 +47,6 @@ interests:
   - Philosophy
   - Entrepreneurship
 
-motto: "Ad astra per aspera."
 ```
 
 ---
@@ -76,7 +75,7 @@ motto: "Ad astra per aspera."
 
 | Project | Description |
 |:--|:--|
-| Kalon Beauty | Beauty & commerce experiment |
+|  |  |
 | Experiments | Small ideas and projects |
 | More to come | An archive in progress |
 
@@ -86,7 +85,6 @@ motto: "Ad astra per aspera."
 
 ### IV. THE RECORD
 
-*An imperfect record of the journey.*
 
 <br/>
 
