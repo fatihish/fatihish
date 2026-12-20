@@ -16,7 +16,7 @@
 
 <br/>
 
-[ GitHub ](https://github.com/fawdyn) · [ Projects ](https://github.com/fawdyn?tab=repositories)
+[ GitHub ](https://github.com/fatihish) · [ Projects ](https://github.com/fatihish?tab=repositories)
 
 </div>
 
